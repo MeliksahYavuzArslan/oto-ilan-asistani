@@ -1,0 +1,229 @@
+{
+  "appName": {
+    "message": "مساعد إعلانات السيارات | Almanca Yaşam",
+    "description": "Extension name"
+  },
+  "appDescription": {
+    "message": "نسخ معلومات الإعلانات من AutoScout24 و Mobile.de إلى الحافظة بشكل جماعي.",
+    "description": "Extension description"
+  },
+  "btnAddCurrent": {
+    "message": "+ إضافة الإعلان الحالي",
+    "description": "Button: Add current listing"
+  },
+  "btnAddAll": {
+    "message": "+ إضافة جميع الألسنة",
+    "description": "Button: Add all tabs"
+  },
+  "btnClear": {
+    "message": "🗑 مسح",
+    "description": "Button: Clear all"
+  },
+  "btnSelectAll": {
+    "message": "تحديد الكل",
+    "description": "Checkbox label: Select all"
+  },
+  "btnCopyAll": {
+    "message": "نسخ الكل",
+    "description": "Button: Copy all"
+  },
+  "btnCopySelected": {
+    "message": "نسخ المحدد",
+    "description": "Button: Copy selected"
+  },
+  "btnExport": {
+    "message": "⬇ تنزيل كـ .txt",
+    "description": "Button: Export as .txt"
+  },
+  "counterZero": {
+    "message": "الذاكرة: 0 إعلان",
+    "description": "Counter when empty"
+  },
+  "counterFormat": {
+    "message": "الذاكرة: $count$ إعلانات",
+    "description": "Counter format",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "selectedFormat": {
+    "message": "$selected$/$total$ مختار",
+    "description": "Selection counter",
+    "placeholders": {
+      "selected": { "content": "$1" },
+      "total": { "content": "$2" }
+    }
+  },
+  "emptyMsg": {
+    "message": "لم يتم إضافة إعلانات بعد.",
+    "description": "Empty state message"
+  },
+  "noTitle": {
+    "message": "(بدون عنوان)",
+    "description": "Placeholder for missing title"
+  },
+  "warningMissingFields": {
+    "message": "⚠ مفقود: $fields$",
+    "description": "Warning for missing fields",
+    "placeholders": {
+      "fields": { "content": "$1" }
+    }
+  },
+  "warningMissingFieldsTooltip": {
+    "message": "لم تتمكن هذه الحقول من الاستخراج من الصفحة. قد تكون بنية الموقع قد تغيرت.",
+    "description": "Tooltip for missing fields warning"
+  },
+  "statusSaveError": {
+    "message": "تعذر الحفظ! قد تكون الذاكرة ممتلئة.",
+    "description": "Error: Cannot save"
+  },
+  "statusCopied": {
+    "message": "تم النسخ!",
+    "description": "Success: Text copied"
+  },
+  "statusClipboardError": {
+    "message": "تعذر النسخ إلى الحافظة.",
+    "description": "Error: Clipboard write failed"
+  },
+  "statusDeleted": {
+    "message": "تم حذف الإعلان.",
+    "description": "Success: Listing deleted"
+  },
+  "statusNoneSelected": {
+    "message": "لم يتم تحديد أي إعلان.",
+    "description": "Error: No selection"
+  },
+  "statusMemoryEmpty": {
+    "message": "الذاكرة فارغة.",
+    "description": "Error: Memory is empty"
+  },
+  "statusCopying": {
+    "message": "جاري النسخ...",
+    "description": "Status: Copying"
+  },
+  "statusInvalidPage": {
+    "message": "لا توجد صفحة إعلان صالحة.",
+    "description": "Error: Invalid page"
+  },
+  "statusAlreadyExists": {
+    "message": "هذا الإعلان موجود بالفعل في الذاكرة!",
+    "description": "Error: Duplicate listing"
+  },
+  "statusScriptError": {
+    "message": "تعذر تشغيل البرنامج النصي.",
+    "description": "Error: Script execution failed"
+  },
+  "statusNoData": {
+    "message": "لم يتم العثور على بيانات.",
+    "description": "Error: No data extracted"
+  },
+  "statusAdded": {
+    "message": "تم إضافة الإعلان!",
+    "description": "Success: Listing added"
+  },
+  "statusAddedWithMissing": {
+    "message": "تم إضافة الإعلان ($count$ حقول مفقودة!)",
+    "description": "Success: Added with missing fields",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "statusNoListingTabs": {
+    "message": "لم يتم العثور على علامات تبويب إعلانات.",
+    "description": "Error: No listing tabs found"
+  },
+  "statusScanning": {
+    "message": "$completed$/$total$ علامات تبويب تم المسح...",
+    "description": "Status: Scanning tabs",
+    "placeholders": {
+      "completed": { "content": "$1" },
+      "total": { "content": "$2" }
+    }
+  },
+  "statusExtractError": {
+    "message": "تعذر استخراج البيانات.",
+    "description": "Error: Extraction failed"
+  },
+  "statusAllDuplicate": {
+    "message": "الكل موجود بالفعل في الذاكرة!",
+    "description": "Error: All listings already exist"
+  },
+  "statusAddedFormat": {
+    "message": "تم إضافة $count$ إعلانات!",
+    "description": "Success: Multiple listings added",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "statusAddedWithTimeout": {
+    "message": "تم إضافة $count$ إعلانات! ($timedOut$ علامات تبويب انتهت المهلة الزمنية)",
+    "description": "Success with timeout note",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "timedOut": { "content": "$2" }
+    }
+  },
+  "statusAddedWithFailed": {
+    "message": "تم إضافة $count$ إعلانات! ($failed$ علامات تبويب لم تتمكن من القراءة)",
+    "description": "Success with failed tabs note",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "failed": { "content": "$2" }
+    }
+  },
+  "statusAddedWithMissingCount": {
+    "message": "⚠ $count$ إعلانات بها حقول مفقودة",
+    "description": "Warning: Some listings have missing fields",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "statusAlreadyEmpty": {
+    "message": "الذاكرة فارغة بالفعل.",
+    "description": "Error: Memory already empty"
+  },
+  "confirmClear": {
+    "message": "سيتم حذف $count$ إعلانات، هل أنت متأكد؟",
+    "description": "Confirmation: Clear memory",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "statusCleared": {
+    "message": "تم مسح الذاكرة.",
+    "description": "Success: Memory cleared"
+  },
+  "statusDownloaded": {
+    "message": "تم التنزيل!",
+    "description": "Success: File downloaded"
+  },
+  "aiInstructionTitle": {
+    "message": "تحليل اختيار المركبات",
+    "description": "AI instruction title"
+  },
+  "aiInstructionPrompt": {
+    "message": "أنت خبير في السيارات. ستتلقى $count$ إعلانات سيارات مستعملة (السعر، الكيلومترات، السنة، المعدات، الأضرار، الرابط).\n\nهدفنا: ليس فقط العثور على الأرخص، بل على الأكثر متانة من حيث الميكانيكا والأقل احتياجاً للإصلاحات.\n\nمهامك:\n1. اختر وصنف أفضل $topN$ سيارات من حيث الموثوقية والسعر المعقول.\n2. لكل سيارة: الاسم، الرابط، تبرير موجز والمخاطر المزمنة للمحرك/الناقل.\n3. علم بإيجاز السيارات التي بها أضرار خطيرة أو كيلومترات مريبة أو تاريخ مشكوك فيه كـ \"تجنب\". وإلا فلا تذكرها.\n4. إذا كان عمر السيارة ضمن ضمان الشركة المصنعة، أذكر أي مشاكل قد تلغيه.\n\nالقواعد:\n- استخدم فقط البيانات المقدمة (السعر، الكيلومترات، الأضرار) لمعلومات الإعلانات.\n- للمشاكل المزمنة والتحليل الميكانيكي، استخدم معرفتك وتقارير TÜV والمنتديات عبر الإنترنت.\n- كن موجزاً وواقعياً وحقيقياً. لا تذكر السيارات العادية.",
+    "description": "AI instruction prompt",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "topN": { "content": "$2" }
+    }
+  },
+  "summaryTable": {
+    "message": "جدول ملخص",
+    "description": "Section header for summary table"
+  },
+  "detailedListings": {
+    "message": "الإعلانات المفصلة",
+    "description": "Section header for detailed listings"
+  },
+  "listingLabel": {
+    "message": "الإعلان $number$",
+    "description": "Listing number label",
+    "placeholders": {
+      "number": { "content": "$1" }
+    }
+  }
+}

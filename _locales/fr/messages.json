@@ -1,0 +1,229 @@
+{
+  "appName": {
+    "message": "Assistant d'Annonces Automobiles | Almanca Yaşam",
+    "description": "Extension name"
+  },
+  "appDescription": {
+    "message": "Copier en bloc les informations d'annonces d'AutoScout24 et Mobile.de dans le presse-papiers.",
+    "description": "Extension description"
+  },
+  "btnAddCurrent": {
+    "message": "+ Ajouter l'Annonce Actuelle",
+    "description": "Button: Add current listing"
+  },
+  "btnAddAll": {
+    "message": "+ Ajouter Tous les Onglets",
+    "description": "Button: Add all tabs"
+  },
+  "btnClear": {
+    "message": "🗑 Effacer",
+    "description": "Button: Clear all"
+  },
+  "btnSelectAll": {
+    "message": "Sélectionner Tout",
+    "description": "Checkbox label: Select all"
+  },
+  "btnCopyAll": {
+    "message": "Copier Tous",
+    "description": "Button: Copy all"
+  },
+  "btnCopySelected": {
+    "message": "Copier les Sélectionnés",
+    "description": "Button: Copy selected"
+  },
+  "btnExport": {
+    "message": "⬇ Télécharger en .txt",
+    "description": "Button: Export as .txt"
+  },
+  "counterZero": {
+    "message": "Mémoire : 0 annonce",
+    "description": "Counter when empty"
+  },
+  "counterFormat": {
+    "message": "Mémoire : $count$ annonces",
+    "description": "Counter format",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "selectedFormat": {
+    "message": "$selected$/$total$ sélectionnés",
+    "description": "Selection counter",
+    "placeholders": {
+      "selected": { "content": "$1" },
+      "total": { "content": "$2" }
+    }
+  },
+  "emptyMsg": {
+    "message": "Aucune annonce n'a été ajoutée pour le moment.",
+    "description": "Empty state message"
+  },
+  "noTitle": {
+    "message": "(Pas de titre)",
+    "description": "Placeholder for missing title"
+  },
+  "warningMissingFields": {
+    "message": "⚠ Manquant : $fields$",
+    "description": "Warning for missing fields",
+    "placeholders": {
+      "fields": { "content": "$1" }
+    }
+  },
+  "warningMissingFieldsTooltip": {
+    "message": "Ces champs n'ont pas pu être extraits de la page. La structure du site web a peut-être changé.",
+    "description": "Tooltip for missing fields warning"
+  },
+  "statusSaveError": {
+    "message": "Impossible d'enregistrer ! La mémoire est peut-être pleine.",
+    "description": "Error: Cannot save"
+  },
+  "statusCopied": {
+    "message": "Copié !",
+    "description": "Success: Text copied"
+  },
+  "statusClipboardError": {
+    "message": "Impossible de copier dans le presse-papiers.",
+    "description": "Error: Clipboard write failed"
+  },
+  "statusDeleted": {
+    "message": "Annonce supprimée.",
+    "description": "Success: Listing deleted"
+  },
+  "statusNoneSelected": {
+    "message": "Aucune annonce sélectionnée.",
+    "description": "Error: No selection"
+  },
+  "statusMemoryEmpty": {
+    "message": "La mémoire est vide.",
+    "description": "Error: Memory is empty"
+  },
+  "statusCopying": {
+    "message": "Copie en cours...",
+    "description": "Status: Copying"
+  },
+  "statusInvalidPage": {
+    "message": "Pas une page d'annonce valide.",
+    "description": "Error: Invalid page"
+  },
+  "statusAlreadyExists": {
+    "message": "Cette annonce est déjà en mémoire !",
+    "description": "Error: Duplicate listing"
+  },
+  "statusScriptError": {
+    "message": "Impossible d'exécuter le script.",
+    "description": "Error: Script execution failed"
+  },
+  "statusNoData": {
+    "message": "Aucune donnée trouvée.",
+    "description": "Error: No data extracted"
+  },
+  "statusAdded": {
+    "message": "Annonce ajoutée !",
+    "description": "Success: Listing added"
+  },
+  "statusAddedWithMissing": {
+    "message": "Annonce ajoutée ($count$ champs manquent !)",
+    "description": "Success: Added with missing fields",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "statusNoListingTabs": {
+    "message": "Aucun onglet d'annonce trouvé.",
+    "description": "Error: No listing tabs found"
+  },
+  "statusScanning": {
+    "message": "$completed$/$total$ onglets analysés...",
+    "description": "Status: Scanning tabs",
+    "placeholders": {
+      "completed": { "content": "$1" },
+      "total": { "content": "$2" }
+    }
+  },
+  "statusExtractError": {
+    "message": "Impossible d'extraire les données.",
+    "description": "Error: Extraction failed"
+  },
+  "statusAllDuplicate": {
+    "message": "Tous sont déjà en mémoire !",
+    "description": "Error: All listings already exist"
+  },
+  "statusAddedFormat": {
+    "message": "$count$ annonces ajoutées !",
+    "description": "Success: Multiple listings added",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "statusAddedWithTimeout": {
+    "message": "$count$ annonces ajoutées ! ($timedOut$ onglets ont dépassé le délai)",
+    "description": "Success with timeout note",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "timedOut": { "content": "$2" }
+    }
+  },
+  "statusAddedWithFailed": {
+    "message": "$count$ annonces ajoutées ! ($failed$ onglets n'ont pas pu être lus)",
+    "description": "Success with failed tabs note",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "failed": { "content": "$2" }
+    }
+  },
+  "statusAddedWithMissingCount": {
+    "message": "⚠ $count$ annonces ont des champs manquants",
+    "description": "Warning: Some listings have missing fields",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "statusAlreadyEmpty": {
+    "message": "La mémoire est déjà vide.",
+    "description": "Error: Memory already empty"
+  },
+  "confirmClear": {
+    "message": "$count$ annonces seront supprimées, êtes-vous sûr ?",
+    "description": "Confirmation: Clear memory",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "statusCleared": {
+    "message": "Mémoire effacée.",
+    "description": "Success: Memory cleared"
+  },
+  "statusDownloaded": {
+    "message": "Téléchargé !",
+    "description": "Success: File downloaded"
+  },
+  "aiInstructionTitle": {
+    "message": "Analyse de sélection de véhicule",
+    "description": "AI instruction title"
+  },
+  "aiInstructionPrompt": {
+    "message": "Vous êtes un expert en automobile. Vous recevrez $count$ annonces de véhicules d'occasion (Prix, KM, Année, Équipement, Dégâts, Lien).\n\nObjectif : Trouver non seulement le moins cher, mais le véhicule mécaniquement le plus solide nécessitant le moins de réparations.\n\nVos tâches :\n1. Sélectionnez et classez les $topN$ véhicules les plus fiables et abordables.\n2. Pour chaque véhicule : Nom, lien, brève justification et risques chroniques moteur/boîte.\n3. Marquez brièvement les véhicules avec dégâts graves, kilométrage suspect ou historique douteux comme \"À éviter\". Sinon, ne mentionnez pas.\n4. Si l'âge du véhicule est couvert par la garantie du fabricant, notez les problèmes qui l'annuleraient.\n\nRègles :\n- Utilisez UNIQUEMENT les données fournies (Prix, KM, Dégâts) pour les annonces.\n- Pour les problèmes chroniques et analyses mécaniques, utilisez vos connaissances, les rapports TÜV et forums en ligne.\n- Soyez concis, factuel et réaliste. Ne mentionnez pas les véhicules moyens.",
+    "description": "AI instruction prompt",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "topN": { "content": "$2" }
+    }
+  },
+  "summaryTable": {
+    "message": "TABLEAU RÉCAPITULATIF",
+    "description": "Section header for summary table"
+  },
+  "detailedListings": {
+    "message": "ANNONCES DÉTAILLÉES",
+    "description": "Section header for detailed listings"
+  },
+  "listingLabel": {
+    "message": "ANNONCE $number$",
+    "description": "Listing number label",
+    "placeholders": {
+      "number": { "content": "$1" }
+    }
+  }
+}

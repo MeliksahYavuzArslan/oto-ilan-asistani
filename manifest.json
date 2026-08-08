@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_appName__",
+  "version": "1.1",
+  "description": "__MSG_appDescription__",
+  "default_locale": "tr",
+  "author": "Melikşah Yavuz Arslan",
+  "homepage_url": "https://www.youtube.com/@YaşamAlmanca",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "clipboardWrite",
+    "tabs",
+    "unlimitedStorage"
+  ],
+  "host_permissions": [
+    "*://*.autoscout24.de/*",
+    "*://*.autoscout24.at/*",
+    "*://*.autoscout24.it/*",
+    "*://*.autoscout24.nl/*",
+    "*://*.autoscout24.be/*",
+    "*://*.autoscout24.ch/*",
+    "*://*.autoscout24.fr/*",
+    "*://*.autoscout24.es/*",
+    "*://*.autoscout24.lu/*",
+    "*://*.mobile.de/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}

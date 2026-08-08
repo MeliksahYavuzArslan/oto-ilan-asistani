@@ -1,0 +1,229 @@
+{
+  "appName": {
+    "message": "دستیار اعلانات خودرو | Almanca Yaşam",
+    "description": "Extension name"
+  },
+  "appDescription": {
+    "message": "کپی کردن دسته‌جمعی اطلاعات آگهی‌ها از AutoScout24 و Mobile.de به کلیپ‌بورد.",
+    "description": "Extension description"
+  },
+  "btnAddCurrent": {
+    "message": "+ اضافه کردن آگهی فعلی",
+    "description": "Button: Add current listing"
+  },
+  "btnAddAll": {
+    "message": "+ اضافه کردن تمام برگه‌ها",
+    "description": "Button: Add all tabs"
+  },
+  "btnClear": {
+    "message": "🗑 پاک کردن",
+    "description": "Button: Clear all"
+  },
+  "btnSelectAll": {
+    "message": "انتخاب همه",
+    "description": "Checkbox label: Select all"
+  },
+  "btnCopyAll": {
+    "message": "کپی کردن همه",
+    "description": "Button: Copy all"
+  },
+  "btnCopySelected": {
+    "message": "کپی کردن موارد انتخاب‌شده",
+    "description": "Button: Copy selected"
+  },
+  "btnExport": {
+    "message": "⬇ دانلود به‌عنوان .txt",
+    "description": "Button: Export as .txt"
+  },
+  "counterZero": {
+    "message": "حافظه: 0 آگهی",
+    "description": "Counter when empty"
+  },
+  "counterFormat": {
+    "message": "حافظه: $count$ آگهی",
+    "description": "Counter format",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "selectedFormat": {
+    "message": "$selected$/$total$ انتخاب‌شده",
+    "description": "Selection counter",
+    "placeholders": {
+      "selected": { "content": "$1" },
+      "total": { "content": "$2" }
+    }
+  },
+  "emptyMsg": {
+    "message": "هنوز آگهی‌ای اضافه نشده است.",
+    "description": "Empty state message"
+  },
+  "noTitle": {
+    "message": "(بدون عنوان)",
+    "description": "Placeholder for missing title"
+  },
+  "warningMissingFields": {
+    "message": "⚠ مفقود: $fields$",
+    "description": "Warning for missing fields",
+    "placeholders": {
+      "fields": { "content": "$1" }
+    }
+  },
+  "warningMissingFieldsTooltip": {
+    "message": "این فیلدها نتوانستند از صفحه استخراج شوند. ساختار وب‌سایت ممکن است تغیر کرده باشد.",
+    "description": "Tooltip for missing fields warning"
+  },
+  "statusSaveError": {
+    "message": "نتوانست ذخیره شود! حافظه ممکن است پر باشد.",
+    "description": "Error: Cannot save"
+  },
+  "statusCopied": {
+    "message": "کپی شد!",
+    "description": "Success: Text copied"
+  },
+  "statusClipboardError": {
+    "message": "نتوانست به کلیپ‌بورد کپی شود.",
+    "description": "Error: Clipboard write failed"
+  },
+  "statusDeleted": {
+    "message": "آگهی حذف شد.",
+    "description": "Success: Listing deleted"
+  },
+  "statusNoneSelected": {
+    "message": "هیچ آگهی‌ای انتخاب نشده است.",
+    "description": "Error: No selection"
+  },
+  "statusMemoryEmpty": {
+    "message": "حافظه خالی است.",
+    "description": "Error: Memory is empty"
+  },
+  "statusCopying": {
+    "message": "درحال کپی...",
+    "description": "Status: Copying"
+  },
+  "statusInvalidPage": {
+    "message": "صفحه آگهی معتبری نیست.",
+    "description": "Error: Invalid page"
+  },
+  "statusAlreadyExists": {
+    "message": "این آگهی قبلاً در حافظه است!",
+    "description": "Error: Duplicate listing"
+  },
+  "statusScriptError": {
+    "message": "نتوانست اسکریپت را اجرا کند.",
+    "description": "Error: Script execution failed"
+  },
+  "statusNoData": {
+    "message": "هیچ داده‌ای پیدا نشد.",
+    "description": "Error: No data extracted"
+  },
+  "statusAdded": {
+    "message": "آگهی اضافه شد!",
+    "description": "Success: Listing added"
+  },
+  "statusAddedWithMissing": {
+    "message": "آگهی اضافه شد ($count$ فیلد مفقود!)",
+    "description": "Success: Added with missing fields",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "statusNoListingTabs": {
+    "message": "هیچ برگه آگهی‌ای پیدا نشد.",
+    "description": "Error: No listing tabs found"
+  },
+  "statusScanning": {
+    "message": "$completed$/$total$ برگه اسکن شد...",
+    "description": "Status: Scanning tabs",
+    "placeholders": {
+      "completed": { "content": "$1" },
+      "total": { "content": "$2" }
+    }
+  },
+  "statusExtractError": {
+    "message": "نتوانست داده را استخراج کند.",
+    "description": "Error: Extraction failed"
+  },
+  "statusAllDuplicate": {
+    "message": "همه قبلاً در حافظه هستند!",
+    "description": "Error: All listings already exist"
+  },
+  "statusAddedFormat": {
+    "message": "$count$ آگهی اضافه شد!",
+    "description": "Success: Multiple listings added",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "statusAddedWithTimeout": {
+    "message": "$count$ آگهی اضافه شد! ($timedOut$ برگه مهلت زمانی تمام شد)",
+    "description": "Success with timeout note",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "timedOut": { "content": "$2" }
+    }
+  },
+  "statusAddedWithFailed": {
+    "message": "$count$ آگهی اضافه شد! ($failed$ برگه نتوانست خوانده شود)",
+    "description": "Success with failed tabs note",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "failed": { "content": "$2" }
+    }
+  },
+  "statusAddedWithMissingCount": {
+    "message": "⚠ $count$ آگهی دارای فیلدهای مفقود است",
+    "description": "Warning: Some listings have missing fields",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "statusAlreadyEmpty": {
+    "message": "حافظه قبلاً خالی است.",
+    "description": "Error: Memory already empty"
+  },
+  "confirmClear": {
+    "message": "$count$ آگهی حذف خواهند شد، مطمئن هستید؟",
+    "description": "Confirmation: Clear memory",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "statusCleared": {
+    "message": "حافظه پاک شد.",
+    "description": "Success: Memory cleared"
+  },
+  "statusDownloaded": {
+    "message": "دانلود شد!",
+    "description": "Success: File downloaded"
+  },
+  "aiInstructionTitle": {
+    "message": "تحلیل انتخاب خودرو",
+    "description": "AI instruction title"
+  },
+  "aiInstructionPrompt": {
+    "message": "شما یک متخصص خودروی. شما $count$ آگهی خودروی دست‌دوم دریافت خواهید کرد (قیمت، کیلومتر، سال، تجهیزات، صدمات، لینک).\n\nهدف ما: نه تنها پیدا کردن ارزان‌ترین، بلکه پیدا کردن خودرویی که از نظر مکانیکی محکم‌تر است و نیاز کمتری به تعمیر دارد.\n\nوظایف شما:\n1. بهترین $topN$ خودرو را از نظر قابلاعتماد بودن و قیمت معقول انتخاب و رتبه‌بندی کنید.\n2. برای هر خودرو: نام، لینک، توجیه کوتاه و ریسک‌های مزمن موتور/گیربکس.\n3. خودروهایی با صدمات شدید، کیلومتراژ مریب یا سابقه مشکوک را به‌طور خلاصه با \"اجتناب کنید\" علامت‌گذاری کنید. غیر از این ذکر نکنید.\n4. اگر سن خودرو با ضمانت سازنده همخوانی داشته باشد، مشکلاتی را ذکر کنید که ممکن است آن را باطل کنند.\n\nقوانین:\n- فقط از داده‌های ارائه‌شده (قیمت، کیلومتر، صدمات) برای اطلاعات آگهی استفاده کنید.\n- برای مشکلات مزمن و تحلیل مکانیکی، از دانش خود، گزارش‌های TÜV و انجمن‌های آنلاین استفاده کنید.\n- مختصر، واقع‌بینانه و واقعی باشید. درباره خودروهای متوسط نگویید.",
+    "description": "AI instruction prompt",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "topN": { "content": "$2" }
+    }
+  },
+  "summaryTable": {
+    "message": "جدول خلاصه",
+    "description": "Section header for summary table"
+  },
+  "detailedListings": {
+    "message": "آگهی‌های تفصیلی",
+    "description": "Section header for detailed listings"
+  },
+  "listingLabel": {
+    "message": "آگهی $number$",
+    "description": "Listing number label",
+    "placeholders": {
+      "number": { "content": "$1" }
+    }
+  }
+}
