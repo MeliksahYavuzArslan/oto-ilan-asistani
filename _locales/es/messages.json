@@ -1,0 +1,265 @@
+{
+  "appName": {
+    "message": "Asistente de Anuncios de Autos",
+    "description": "The name of the extension"
+  },
+  "appDescription": {
+    "message": "Copia anuncios de AutoScout24 y Mobile.de con un clic para IA.",
+    "description": "The description of the extension"
+  },
+  "btnAddCurrent": {
+    "message": "+ Anuncio Actual",
+    "description": "Button to add current tab"
+  },
+  "btnAddAll": {
+    "message": "+ Añadir Todas las Pestañas",
+    "description": "Button to add all tabs"
+  },
+  "btnClear": {
+    "message": "Limpiar",
+    "description": "Button to clear storage"
+  },
+  "counterZero": {
+    "message": "Memoria: 0 anuncios",
+    "description": "Counter zero state"
+  },
+  "counterFormat": {
+    "message": "Memoria: $count$ anuncios",
+    "description": "Counter format with count",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "btnSelectAll": {
+    "message": "Seleccionar Todo",
+    "description": "Select all checkbox label"
+  },
+  "btnCopyAll": {
+    "message": "Copiar Todo",
+    "description": "Copy all button"
+  },
+  "btnCopySelected": {
+    "message": "Copiar Seleccionados",
+    "description": "Copy selected button"
+  },
+  "emptyMsg": {
+    "message": "Aún no hay anuncios.<br>Ve a un anuncio y haz clic arriba.",
+    "description": "Empty state message"
+  },
+  "btnExport": {
+    "message": "Descargar como .txt",
+    "description": "Export button text"
+  },
+  "selectedFormat": {
+    "message": "$selected$ / $total$ seleccionados",
+    "description": "Selected count format",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "noTitle": {
+    "message": "Anuncio Sin Título",
+    "description": "Default title if missing"
+  },
+  "warningMissingFields": {
+    "message": "Falta: $fields$",
+    "description": "Missing fields warning badge",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "warningMissingFieldsTooltip": {
+    "message": "Algunos campos no se pudieron leer automáticamente.",
+    "description": "Missing fields tooltip"
+  },
+  "aiInstructionPrompt": {
+    "message": "Eres un inspector de automóviles experto. Se te darán $count$ anuncios de coches usados.",
+    "description": "AI instruction prompt header",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "topN": {
+        "content": "$2"
+      }
+    }
+  },
+  "aiExpertPromptText": {
+    "message": "Eres un inspector de automóviles experto. Se te darán 2 anuncios de coches usados (Precio, KM, Año, Equipamiento, Daños, Enlace).\n\nNuestro objetivo: Encontrar no solo el coche más barato, sino el mecánicamente más sólido que requiera menos visitas al mecánico.\n\nTu tarea:\n1. Selecciona y clasifica los 2 anuncios más sólidos y viables.\n2. Para cada vehículo, especifica: nombre del vehículo, enlace, breve justificación y riesgos crónicos del motor/transmisión.\n3. Indica brevemente los anuncios con daños graves, kilometraje arriesgado o detalles sospechosos como \"Evitar\". De lo contrario, no lo menciones.\n4. Si la edad del vehículo califica para la garantía del fabricante, especifica cualquier problema que pueda anular este estado de garantía.\n\nReglas:\n- Usa ÚNICAMENTE el texto proporcionado para los datos del anuncio (Precio, KM, Daños).\n- Usa TUS PROPIOS conocimientos técnicos, informes de la TÜV e información de foros de Internet para el análisis mecánico.\n- Sé breve, claro y realista. Nunca menciones anuncios promedio.",
+    "description": "Full expert prompt text for AI in Spanish"
+  },
+  "summaryTable": {
+    "message": "TABLA RESUMEN",
+    "description": "Summary table label"
+  },
+  "detailedListings": {
+    "message": "ANUNCIOS DETALLADOS",
+    "description": "Detailed listings label"
+  },
+  "listingLabel": {
+    "message": "ANUNCIO $order$",
+    "description": "Listing index label",
+    "placeholders": {
+      "order": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusSaveError": {
+    "message": "¡Error al guardar!",
+    "description": "Save error status"
+  },
+  "statusClipboardError": {
+    "message": "¡Error al copiar al portapapeles!",
+    "description": "Clipboard error status"
+  },
+  "statusDeleted": {
+    "message": "Anuncio eliminado.",
+    "description": "Listing deleted status"
+  },
+  "statusNoneSelected": {
+    "message": "¡Por favor selecciona al menos un anuncio!",
+    "description": "No selection error"
+  },
+  "statusMemoryEmpty": {
+    "message": "¡La memoria está vacía!",
+    "description": "Memory empty error"
+  },
+  "statusInvalidPage": {
+    "message": "¡No se encontró ningún anuncio válido en esta página!",
+    "description": "Invalid page error"
+  },
+  "statusCopying": {
+    "message": "Leyendo anuncio...",
+    "description": "Copying status"
+  },
+  "statusAlreadyExists": {
+    "message": "¡Este anuncio ya está en la memoria!",
+    "description": "Already exists error"
+  },
+  "statusScriptError": {
+    "message": "¡Error de ejecución de script!",
+    "description": "Script error status"
+  },
+  "statusNoData": {
+    "message": "¡No se pudieron leer los datos del anuncio!",
+    "description": "No data error"
+  },
+  "statusAdded": {
+    "message": "¡Anuncio añadido con éxito!",
+    "description": "Added successfully status"
+  },
+  "statusAddedWithMissing": {
+    "message": "¡Anuncio añadido! ($count$ campos faltantes)",
+    "description": "Added with missing fields warning",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoListingTabs": {
+    "message": "¡No se encontraron anuncios en las pestañas abiertas!",
+    "description": "No listing tabs error"
+  },
+  "statusScanning": {
+    "message": "Escaneando: $completed$ / $total$",
+    "description": "Scanning progress status",
+    "placeholders": {
+      "completed": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusExtractError": {
+    "message": "¡No se pudieron leer los datos de ningún anuncio!",
+    "description": "Extract error status"
+  },
+  "statusAllDuplicate": {
+    "message": "Todos los anuncios ya estaban en la memoria.",
+    "description": "All duplicate status"
+  },
+  "statusAddedFormat": {
+    "message": "¡$count$ anuncios añadidos!",
+    "description": "Added count format",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAddedWithTimeout": {
+    "message": "$added$ añadidos ($timeout$ pestañas agotadas)",
+    "description": "Added with timeout",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "timeout": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddedWithFailed": {
+    "message": "$added$ añadidos ($failed$ pestañas ilegibles)",
+    "description": "Added with failed count",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "failed": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddedWithMissingCount": {
+    "message": "⚠️ $count$ anuncios tienen campos faltantes",
+    "description": "Added with missing count",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAlreadyEmpty": {
+    "message": "¡La memoria ya está vacía!",
+    "description": "Already empty status"
+  },
+  "statusCleared": {
+    "message": "Memoria borrada.",
+    "description": "Cleared status"
+  },
+  "statusDownloaded": {
+    "message": "Archivo descargado.",
+    "description": "Downloaded status"
+  },
+  "statusCopied": {
+    "message": "¡Copiado!",
+    "description": "Copied status"
+  },
+  "confirmClear": {
+    "message": "Se eliminarán los $count$ anuncios de la memoria. ¿Estás seguro?",
+    "description": "Clear confirmation prompt",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ownerLabel": {
+    "message": "Propietario",
+    "description": "Owner label in summary table"
+  }
+}

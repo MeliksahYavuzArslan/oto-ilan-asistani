@@ -1,0 +1,233 @@
+{
+  "appName": {
+    "message": "Oto İlan Asistanı | Almanca Yaşam",
+    "description": "Extension name"
+  },
+  "appDescription": {
+    "message": "AutoScout24 ve Mobile.de ilan bilgilerini toplu olarak panoya kopyalar.",
+    "description": "Extension description"
+  },
+  "btnAddCurrent": {
+    "message": "+ Şu Anki İlan",
+    "description": "Button: Add current listing"
+  },
+  "btnAddAll": {
+    "message": "+ Tüm Sekmeleri Ekle",
+    "description": "Button: Add all tabs"
+  },
+  "btnClear": {
+    "message": "🗑 Temizle",
+    "description": "Button: Clear all"
+  },
+  "btnSelectAll": {
+    "message": "Tümünü Seç",
+    "description": "Checkbox label: Select all"
+  },
+  "btnCopyAll": {
+    "message": "Tümünü Kopyala",
+    "description": "Button: Copy all"
+  },
+  "btnCopySelected": {
+    "message": "Seçilenleri Kopyala",
+    "description": "Button: Copy selected"
+  },
+  "btnExport": {
+    "message": "⬇ .txt Olarak İndir",
+    "description": "Button: Export as .txt"
+  },
+  "counterZero": {
+    "message": "Hafızada: 0 ilan",
+    "description": "Counter when empty"
+  },
+  "counterFormat": {
+    "message": "Hafızada: $count$ ilan",
+    "description": "Counter format",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "selectedFormat": {
+    "message": "$selected$/$total$ seçili",
+    "description": "Selection counter",
+    "placeholders": {
+      "selected": { "content": "$1" },
+      "total": { "content": "$2" }
+    }
+  },
+  "emptyMsg": {
+    "message": "Henüz ilan eklenmedi.",
+    "description": "Empty state message"
+  },
+  "noTitle": {
+    "message": "(Başlık yok)",
+    "description": "Placeholder for missing title"
+  },
+  "warningMissingFields": {
+    "message": "⚠ Eksik: $fields$",
+    "description": "Warning for missing fields",
+    "placeholders": {
+      "fields": { "content": "$1" }
+    }
+  },
+  "warningMissingFieldsTooltip": {
+    "message": "Bu alanlar sayfadan çekilemedi. Site yapısı değişmiş olabilir.",
+    "description": "Tooltip for missing fields warning"
+  },
+  "statusSaveError": {
+    "message": "Kaydedilemedi! Hafıza dolu olabilir.",
+    "description": "Error: Cannot save"
+  },
+  "statusCopied": {
+    "message": "Kopyalandı!",
+    "description": "Success: Text copied"
+  },
+  "statusClipboardError": {
+    "message": "Panoya yazılamadı.",
+    "description": "Error: Clipboard write failed"
+  },
+  "statusDeleted": {
+    "message": "İlan silindi.",
+    "description": "Success: Listing deleted"
+  },
+  "statusNoneSelected": {
+    "message": "Hiçbir ilan seçilmedi.",
+    "description": "Error: No selection"
+  },
+  "statusMemoryEmpty": {
+    "message": "Hafıza boş.",
+    "description": "Error: Memory is empty"
+  },
+  "statusCopying": {
+    "message": "Kopyalanıyor...",
+    "description": "Status: Copying"
+  },
+  "statusInvalidPage": {
+    "message": "Geçerli bir ilan sayfası değil.",
+    "description": "Error: Invalid page"
+  },
+  "statusAlreadyExists": {
+    "message": "Bu ilan zaten hafızada!",
+    "description": "Error: Duplicate listing"
+  },
+  "statusScriptError": {
+    "message": "Script çalıştırılamadı.",
+    "description": "Error: Script execution failed"
+  },
+  "statusNoData": {
+    "message": "Veri bulunamadı.",
+    "description": "Error: No data extracted"
+  },
+  "statusAdded": {
+    "message": "İlan eklendi!",
+    "description": "Success: Listing added"
+  },
+  "statusAddedWithMissing": {
+    "message": "İlan eklendi ($count$ alan eksik!)",
+    "description": "Success: Added with missing fields",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "statusNoListingTabs": {
+    "message": "İlan sekmesi bulunamadı.",
+    "description": "Error: No listing tabs found"
+  },
+  "statusScanning": {
+    "message": "$completed$/$total$ sekme tarandı...",
+    "description": "Status: Scanning tabs",
+    "placeholders": {
+      "completed": { "content": "$1" },
+      "total": { "content": "$2" }
+    }
+  },
+  "statusExtractError": {
+    "message": "Veri çekilemedi.",
+    "description": "Error: Extraction failed"
+  },
+  "statusAllDuplicate": {
+    "message": "Hepsi zaten hafızada!",
+    "description": "Error: All listings already exist"
+  },
+  "statusAddedFormat": {
+    "message": "$count$ ilan eklendi!",
+    "description": "Success: Multiple listings added",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "statusAddedWithTimeout": {
+    "message": "$count$ ilan eklendi! ($timedOut$ sekme zaman aşımına uğradı)",
+    "description": "Success with timeout note",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "timedOut": { "content": "$2" }
+    }
+  },
+  "statusAddedWithFailed": {
+    "message": "$count$ ilan eklendi! ($failed$ sekme okunamadı)",
+    "description": "Success with failed tabs note",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "failed": { "content": "$2" }
+    }
+  },
+  "statusAddedWithMissingCount": {
+    "message": "⚠ $count$ ilanda eksik alan var",
+    "description": "Warning: Some listings have missing fields",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "statusAlreadyEmpty": {
+    "message": "Hafıza zaten boş.",
+    "description": "Error: Memory already empty"
+  },
+  "confirmClear": {
+    "message": "$count$ ilan silinecek, emin misin?",
+    "description": "Confirmation: Clear memory",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "statusCleared": {
+    "message": "Hafıza sıfırlandı.",
+    "description": "Success: Memory cleared"
+  },
+  "statusDownloaded": {
+    "message": "İndirildi!",
+    "description": "Success: File downloaded"
+  },
+  "aiInstructionTitle": {
+    "message": "Araç seçim analizi",
+    "description": "AI instruction title"
+  },
+  "aiInstructionPrompt": {
+    "message": "Sen uzman bir oto ekspertizsin. Sana $count$ adet ikinci el araç ilanı verilecek (Fiyat, KM, Yıl, Donanım, Hasar, Link).\n\nAmacımız: Sadece ucuz olanı değil, mekanik olarak en sağlam ve sanayiye en az uğratacak aracı bulmak.\n\nGörevin:\n1. En sağlam ve alınabilir $topN$ ilanı seçip sırala.\n2. Her araç için: Araç adı, link, kısa seçim gerekçesi ve motor/şanzımanın kronik risklerini belirt.\n3. Hasarı ağır, KM'si riskli veya şüpheli ilanları \"Uzak Durulmalı\" diye kısaca belirt. Yoksa belirtme.\n4. Araç yaşı üretici garantisine uygunsa, bu garanti durumunu bozabilecek problemleri belirt.\n\nKurallar:\n- İlan verileri (Fiyat, KM, Hasar) için SADECE verdiğim metni kullan.\n- Kronik sorun ve mekanik analiz için KENDİ teknik bilgini, TÜV raporlarını, internet forumlarındaki bilgileri kullan.\n- Kısa, net ve gerçekçi ol. Ortalama ilanlardan hiç bahsetme.",
+    "description": "AI instruction prompt",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "topN": { "content": "$2" }
+    }
+  },
+  "summaryTable": {
+    "message": "ÖZET TABLO",
+    "description": "Section header for summary table"
+  },
+  "detailedListings": {
+    "message": "DETAYLI İLANLAR",
+    "description": "Section header for detailed listings"
+  },
+  "listingLabel": {
+    "message": "İLAN $number$",
+    "description": "Listing number label",
+    "placeholders": {
+      "number": { "content": "$1" }
+    }
+  },
+  "ownerLabel": {
+    "message": "Sahip",
+    "description": "Owner label in summary table"
+  }
+}

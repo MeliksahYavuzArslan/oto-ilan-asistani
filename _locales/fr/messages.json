@@ -1,0 +1,265 @@
+{
+  "appName": {
+    "message": "Assistant d'Annonces Auto",
+    "description": "The name of the extension"
+  },
+  "appDescription": {
+    "message": "Copie les annonces AutoScout24 et Mobile.de en un clic pour l'IA.",
+    "description": "The description of the extension"
+  },
+  "btnAddCurrent": {
+    "message": "+ Annonce Actuelle",
+    "description": "Button to add current tab"
+  },
+  "btnAddAll": {
+    "message": "+ Ajouter Tous les Onglets",
+    "description": "Button to add all tabs"
+  },
+  "btnClear": {
+    "message": "Effacer",
+    "description": "Button to clear storage"
+  },
+  "counterZero": {
+    "message": "Mémoire : 0 annonces",
+    "description": "Counter zero state"
+  },
+  "counterFormat": {
+    "message": "Mémoire : $count$ annonces",
+    "description": "Counter format with count",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "btnSelectAll": {
+    "message": "Tout Sélectionner",
+    "description": "Select all checkbox label"
+  },
+  "btnCopyAll": {
+    "message": "Tout Copier",
+    "description": "Copy all button"
+  },
+  "btnCopySelected": {
+    "message": "Copier la Sélection",
+    "description": "Copy selected button"
+  },
+  "emptyMsg": {
+    "message": "Aucune annonce ajoutée.<br>Allez sur une annonce et cliquez ci-dessus.",
+    "description": "Empty state message"
+  },
+  "btnExport": {
+    "message": "Télécharger en .txt",
+    "description": "Export button text"
+  },
+  "selectedFormat": {
+    "message": "$selected$ / $total$ sélectionnés",
+    "description": "Selected count format",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "noTitle": {
+    "message": "Annonce Sans Titre",
+    "description": "Default title if missing"
+  },
+  "warningMissingFields": {
+    "message": "Manquant : $fields$",
+    "description": "Missing fields warning badge",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "warningMissingFieldsTooltip": {
+    "message": "Certains champs n'ont pas pu être lus automatiquement.",
+    "description": "Missing fields tooltip"
+  },
+  "aiInstructionPrompt": {
+    "message": "Vous êtes un expert en inspection automobile. On vous donnera $count$ annonces de voitures d'occasion.",
+    "description": "AI instruction prompt header",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "topN": {
+        "content": "$2"
+      }
+    }
+  },
+  "aiExpertPromptText": {
+    "message": "Vous êtes un expert en inspection automobile. On vous donnera 2 annonces de voitures d'occasion (Prix, KM, Année, Équipement, Dommages, Lien).\n\nNotre objectif : Trouver non seulement la voiture la moins chère, mais la plus saine mécaniquement qui nécessitera le moins de visites chez le garagiste.\n\nVotre tâche :\n1. Sélectionnez et classez les 2 annonces les plus saines et viables.\n2. Pour chaque véhicule, spécifiez : nom du véhicule, lien, brève justification du choix et risques chroniques du moteur/transmission.\n3. Notez brièvement les annonces avec de lourds dommages, kilométrage risqué ou détails suspects comme \"À Éviter\". Sinon, ne le mentionnez pas.\n4. Si l'âge du véhicule donne droit à une garantie constructeur, spécifiez les problèmes qui pourraient annuler ce statut de garantie.\n\nRègles :\n- Utilisez UNIQUEMENT le texte fourni pour les données (Prix, KM, Dommages).\n- Utilisez vos PROPRES connaissances techniques, rapports TÜV et forums Internet pour l'analyse mécanique.\n- Soyez bref, clair et réaliste. Ne mentionnez jamais les annonces moyennes.",
+    "description": "Full expert prompt text for AI in French"
+  },
+  "summaryTable": {
+    "message": "TABLEAU RÉCAPITULATIF",
+    "description": "Summary table label"
+  },
+  "detailedListings": {
+    "message": "ANNONCES DÉTAILLÉES",
+    "description": "Detailed listings label"
+  },
+  "listingLabel": {
+    "message": "ANNONCE $order$",
+    "description": "Listing index label",
+    "placeholders": {
+      "order": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusSaveError": {
+    "message": "Erreur de sauvegarde !",
+    "description": "Save error status"
+  },
+  "statusClipboardError": {
+    "message": "Échec de la copie dans le presse-papiers !",
+    "description": "Clipboard error status"
+  },
+  "statusDeleted": {
+    "message": "Annonce supprimée.",
+    "description": "Listing deleted status"
+  },
+  "statusNoneSelected": {
+    "message": "Veuillez d'abord sélectionner au moins une annonce !",
+    "description": "No selection error"
+  },
+  "statusMemoryEmpty": {
+    "message": "La mémoire est vide !",
+    "description": "Memory empty error"
+  },
+  "statusInvalidPage": {
+    "message": "Aucune annonce valide trouvée sur cette page !",
+    "description": "Invalid page error"
+  },
+  "statusCopying": {
+    "message": "Lecture de l'annonce...",
+    "description": "Copying status"
+  },
+  "statusAlreadyExists": {
+    "message": "Cette annonce est déjà en mémoire !",
+    "description": "Already exists error"
+  },
+  "statusScriptError": {
+    "message": "Erreur d'exécution du script !",
+    "description": "Script error status"
+  },
+  "statusNoData": {
+    "message": "Impossible de lire les données de l'annonce !",
+    "description": "No data error"
+  },
+  "statusAdded": {
+    "message": "Annonce ajoutée avec succès !",
+    "description": "Added successfully status"
+  },
+  "statusAddedWithMissing": {
+    "message": "Annonce ajoutée ! ($count$ champs manquants)",
+    "description": "Added with missing fields warning",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoListingTabs": {
+    "message": "Aucune annonce trouvée dans les onglets ouverts !",
+    "description": "No listing tabs error"
+  },
+  "statusScanning": {
+    "message": "Analyse : $completed$ / $total$",
+    "description": "Scanning progress status",
+    "placeholders": {
+      "completed": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusExtractError": {
+    "message": "Impossible de lire les données d'aucune annonce !",
+    "description": "Extract error status"
+  },
+  "statusAllDuplicate": {
+    "message": "Toutes les annonces étaient déjà en mémoire.",
+    "description": "All duplicate status"
+  },
+  "statusAddedFormat": {
+    "message": "$count$ annonces ajoutées !",
+    "description": "Added count format",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAddedWithTimeout": {
+    "message": "$added$ ajoutées ($timeout$ onglets expirés)",
+    "description": "Added with timeout",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "timeout": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddedWithFailed": {
+    "message": "$added$ ajoutées ($failed$ onglets illisibles)",
+    "description": "Added with failed count",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "failed": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddedWithMissingCount": {
+    "message": "⚠️ $count$ annonces ont des champs manquants",
+    "description": "Added with missing count",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAlreadyEmpty": {
+    "message": "La mémoire est déjà vide !",
+    "description": "Already empty status"
+  },
+  "statusCleared": {
+    "message": "Mémoire effacée.",
+    "description": "Cleared status"
+  },
+  "statusDownloaded": {
+    "message": "Fichier téléchargé.",
+    "description": "Downloaded status"
+  },
+  "statusCopied": {
+    "message": "Copié !",
+    "description": "Copied status"
+  },
+  "confirmClear": {
+    "message": "Les $count$ annonces en mémoire seront supprimées. Êtes-vous sûr ?",
+    "description": "Clear confirmation prompt",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ownerLabel": {
+    "message": "Propriétaire",
+    "description": "Owner label in summary table"
+  }
+}

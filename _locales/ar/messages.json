@@ -1,0 +1,265 @@
+{
+  "appName": {
+    "message": "مساعد إعلانات السيارات",
+    "description": "The name of the extension"
+  },
+  "appDescription": {
+    "message": "يقوم بنسخ إعلانات AutoScout24 و Mobile.de بنقرة واحدة للذكاء الاصطناعي.",
+    "description": "The description of the extension"
+  },
+  "btnAddCurrent": {
+    "message": "+ الإعلان الحالي",
+    "description": "Button to add current tab"
+  },
+  "btnAddAll": {
+    "message": "+ إضافة كل علامات التبويب",
+    "description": "Button to add all tabs"
+  },
+  "btnClear": {
+    "message": "مسح",
+    "description": "Button to clear storage"
+  },
+  "counterZero": {
+    "message": "الذاكرة: 0 إعلانات",
+    "description": "Counter zero state"
+  },
+  "counterFormat": {
+    "message": "الذاكرة: $count$ إعلانات",
+    "description": "Counter format with count",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "btnSelectAll": {
+    "message": "تحديد الكل",
+    "description": "Select all checkbox label"
+  },
+  "btnCopyAll": {
+    "message": "نسخ الكل",
+    "description": "Copy all button"
+  },
+  "btnCopySelected": {
+    "message": "نسخ المحدد",
+    "description": "Copy selected button"
+  },
+  "emptyMsg": {
+    "message": "لم تتم إضافة إعلانات بعد.<br>انتقل إلى صفحة إعلان واضغط على الأزرار أعلاه.",
+    "description": "Empty state message"
+  },
+  "btnExport": {
+    "message": "تحميل كـ .txt",
+    "description": "Export button text"
+  },
+  "selectedFormat": {
+    "message": "تم تحديد $selected$ / $total$",
+    "description": "Selected count format",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "noTitle": {
+    "message": "إعلان بدون عنوان",
+    "description": "Default title if missing"
+  },
+  "warningMissingFields": {
+    "message": "مفقود: $fields$",
+    "description": "Missing fields warning badge",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "warningMissingFieldsTooltip": {
+    "message": "تعذر قراءة بعض الحقول تلقائياً لهذا الإعلان.",
+    "description": "Missing fields tooltip"
+  },
+  "aiInstructionPrompt": {
+    "message": "أنت خبير فحص سيارات. سيتم تزويدك بـ $count$ إعلانات سيارات مستعملة.",
+    "description": "AI instruction prompt header",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "topN": {
+        "content": "$2"
+      }
+    }
+  },
+  "aiExpertPromptText": {
+    "message": "أنت خبير فحص سيارات. سيتم تزويدك بـ إعلاني سيارات مستعملة (السعر، الكيلومترات، السنة، التجهيزات، الأضرار، الرابط).\n\nهدفنا: العثور ليس فقط على السيارة الأرخص، بل الأكثر متانة ميكانيكياً والتي تتطلب أقل عدد من الزيارات للميكانيكي.\n\nمهمتك:\n1. حدد ورتب أفضل إعلانين متينين وقابلين للشراء.\n2. لكل سيارة، حدد: اسم السيارة، الرابط، سبب الاختيار باختصار، والمخاطر المزمنة للمحرك/ناقل الحركة.\n3. أشر باختصار إلى الإعلانات التي بها أضرار جسيمة، أو كيلومترات خطيرة، أو تفاصيل مشبوهة بعبارة \"يجب تجنبها\". وإلا فلا تذكرها.\n4. إذا كانت عمر السيارة مؤهلاً لضمان المصنع، فحدد أي مشكلات قد تبطل حالة الضمان هذه.\n\nالقواعد:\n- استخدم فقط النص المقدم لبيانات الإعلان (السعر، الكيلومترات، الأضرار).\n- استخدم معرفتك الفنية الخاصة، وتقارير TÜV، ومعلومات منتديات الإنترنت للتحليل الميكانيكي.\n- كن موجزاً، واضحاً، وواقعياً. لا تذكر الإعلانات المتوسطة أبداً.",
+    "description": "Full expert prompt text for AI in Arabic"
+  },
+  "summaryTable": {
+    "message": "جدول ملخص",
+    "description": "Summary table label"
+  },
+  "detailedListings": {
+    "message": "الإعلانات المفصلة",
+    "description": "Detailed listings label"
+  },
+  "listingLabel": {
+    "message": "الإعلان $order$",
+    "description": "Listing index label",
+    "placeholders": {
+      "order": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusSaveError": {
+    "message": "حدث خطأ أثناء الحفظ!",
+    "description": "Save error status"
+  },
+  "statusClipboardError": {
+    "message": "فشل النسخ إلى الحافظة!",
+    "description": "Clipboard error status"
+  },
+  "statusDeleted": {
+    "message": "تم حذف الإعلان.",
+    "description": "Listing deleted status"
+  },
+  "statusNoneSelected": {
+    "message": "الرجاء تحديد إعلان واحد على الأقل أولاً!",
+    "description": "No selection error"
+  },
+  "statusMemoryEmpty": {
+    "message": "الذاكرة فارغة!",
+    "description": "Memory empty error"
+  },
+  "statusInvalidPage": {
+    "message": "لم يتم العثور على إعلان صالح في هذه الصفحة!",
+    "description": "Invalid page error"
+  },
+  "statusCopying": {
+    "message": "جاري قراءة الإعلان...",
+    "description": "Copying status"
+  },
+  "statusAlreadyExists": {
+    "message": "هذا الإعلان موجود بالفعل في الذاكرة!",
+    "description": "Already exists error"
+  },
+  "statusScriptError": {
+    "message": "خطأ في تنفيذ البرنامج النصي!",
+    "description": "Script error status"
+  },
+  "statusNoData": {
+    "message": "تعذر قراءة بيانات الإعلان!",
+    "description": "No data error"
+  },
+  "statusAdded": {
+    "message": "تم إضافة الإعلان بنجاح!",
+    "description": "Added successfully status"
+  },
+  "statusAddedWithMissing": {
+    "message": "تم إضافة الإعلان! ($count$ حقول مفقودة)",
+    "description": "Added with missing fields warning",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoListingTabs": {
+    "message": "لم يتم العثور على إعلانات في علامات التبويب المفتوحة!",
+    "description": "No listing tabs error"
+  },
+  "statusScanning": {
+    "message": "جاري الفحص: $completed$ / $total$",
+    "description": "Scanning progress status",
+    "placeholders": {
+      "completed": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusExtractError": {
+    "message": "تعذر قراءة بيانات أي إعلان!",
+    "description": "Extract error status"
+  },
+  "statusAllDuplicate": {
+    "message": "كل الإعلانات موجودة مسبقاً في الذاكرة.",
+    "description": "All duplicate status"
+  },
+  "statusAddedFormat": {
+    "message": "تم إضافة $count$ إعلانات!",
+    "description": "Added count format",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAddedWithTimeout": {
+    "message": "تم إضافة $added$ ($timeout$ علامات تبويب انتهى وقتها)",
+    "description": "Added with timeout",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "timeout": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddedWithFailed": {
+    "message": "تم إضافة $added$ ($failed$ علامات تبويب غير مقروءة)",
+    "description": "Added with failed count",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "failed": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddedWithMissingCount": {
+    "message": "⚠️ $count$ إعلانات تحتوي على حقول مفقودة",
+    "description": "Added with missing count",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAlreadyEmpty": {
+    "message": "الذاكرة فارغة بالفعل!",
+    "description": "Already empty status"
+  },
+  "statusCleared": {
+    "message": "تم مسح الذاكرة.",
+    "description": "Cleared status"
+  },
+  "statusDownloaded": {
+    "message": "تم تنزيل الملف.",
+    "description": "Downloaded status"
+  },
+  "statusCopied": {
+    "message": "تم النسخ!",
+    "description": "Copied status"
+  },
+  "confirmClear": {
+    "message": "سيتم حذف جميع إعلانات الذاكرة الـ $count$. هل أنت متأكد؟",
+    "description": "Clear confirmation prompt",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ownerLabel": {
+    "message": "المالك",
+    "description": "Owner label in summary table"
+  }
+}

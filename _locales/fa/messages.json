@@ -1,0 +1,265 @@
+{
+  "appName": {
+    "message": " دستیار آگهی خودرو",
+    "description": "The name of the extension"
+  },
+  "appDescription": {
+    "message": "آگهی‌های AutoScout24 و Mobile.de را با یک کلیک برای هوش مصنوعی کپی می‌کند.",
+    "description": "The description of the extension"
+  },
+  "btnAddCurrent": {
+    "message": "+ آگهی فعلی",
+    "description": "Button to add current tab"
+  },
+  "btnAddAll": {
+    "message": "+ افزودن همه برگه‌ها",
+    "description": "Button to add all tabs"
+  },
+  "btnClear": {
+    "message": "پاک کردن",
+    "description": "Button to clear storage"
+  },
+  "counterZero": {
+    "message": "حافظه: 0 آگهی",
+    "description": "Counter zero state"
+  },
+  "counterFormat": {
+    "message": "حافظه: $count$ آگهی",
+    "description": "Counter format with count",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "btnSelectAll": {
+    "message": "انتخاب همه",
+    "description": "Select all checkbox label"
+  },
+  "btnCopyAll": {
+    "message": "کپی همه",
+    "description": "Copy all button"
+  },
+  "btnCopySelected": {
+    "message": "کپی موارد انتخاب شده",
+    "description": "Copy selected button"
+  },
+  "emptyMsg": {
+    "message": "هنوز آگهی اضافه نشده است.<br>به صفحه آگهی بروید و روی دکمه‌های بالا کلیک کنید.",
+    "description": "Empty state message"
+  },
+  "btnExport": {
+    "message": "دانلود به صورت .txt",
+    "description": "Export button text"
+  },
+  "selectedFormat": {
+    "message": "$selected$ / $total$ انتخاب شد",
+    "description": "Selected count format",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "noTitle": {
+    "message": "آگهی بدون عنوان",
+    "description": "Default title if missing"
+  },
+  "warningMissingFields": {
+    "message": "مفقود: $fields$",
+    "description": "Missing fields warning badge",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "warningMissingFieldsTooltip": {
+    "message": "برخی از فیلدها برای این آگهی به طور خودکار خوانده نشد.",
+    "description": "Missing fields tooltip"
+  },
+  "aiInstructionPrompt": {
+    "message": "شما یک بازرس متخصص خودرو هستید. $count$ آگهی خودرو دست دوم به شما داده خواهد شد.",
+    "description": "AI instruction prompt header",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "topN": {
+        "content": "$2"
+      }
+    }
+  },
+  "aiExpertPromptText": {
+    "message": "شما یک بازرس متخصص خودرو هستید. 2 آگهی خودرو دست دوم به شما داده خواهد شد (قیمت، کیلومتر، سال، تجهیزات، خسارت، لینک).\n\nهدف ما: یافتن نه تنها ارزان‌ترین خودرو، بلکه از نظر مکانیکی سالم‌ترین خودرویی که کمترین نیاز را به تعمیرگاه داشته باشد.\n\nوظیفه شما:\n1. 2 آگهی سالم‌تر و قابل خرید را انتخاب و رتبه‌بندی کنید.\n2. برای هر خودرو مشخص کنید: نام خودرو، لینک، دلیل انتخاب کوتاه، و خطرات مزمن موتور/گیربکس.\n3. آگهی‌های دارای خسارت سنگین، کیلومتر پرخطر یا جزئیات مشکوک را به طور خلاصه به عنوان \"پرهیز شود\" ذکر کنید. در غیر این صورت ذکر نکنید.\n4. اگر سن خودرو واجد شرایط گارانتی سازنده است، هر مشکلی را که می‌تواند این وضعیت گارانتی را باطل کند، مشخص کنید.\n\nقوانین:\n- فقط از متن ارائه شده برای داده‌های آگهی (قیمت، کیلومتر، خسارت) استفاده کنید.\n- برای مسائل مزمن و تحلیل مکانیکی از دانش فنی خود، گزارش‌های TÜV و اطلاعات فروم‌های اینترنتی استفاده کنید.\n- مختصر، واضح و واقع‌بینانه باشید. هرگز به آگهی‌های متوسط اشاره نکنید.",
+    "description": "Full expert prompt text for AI in Persian"
+  },
+  "summaryTable": {
+    "message": "جدول خلاصه",
+    "description": "Summary table label"
+  },
+  "detailedListings": {
+    "message": "آگهی‌های تفصیلی",
+    "description": "Detailed listings label"
+  },
+  "listingLabel": {
+    "message": "آگهی $order$",
+    "description": "Listing index label",
+    "placeholders": {
+      "order": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusSaveError": {
+    "message": "خطای ذخیره‌سازی رخ داد!",
+    "description": "Save error status"
+  },
+  "statusClipboardError": {
+    "message": "کپی در کلیپ‌بورد انجام نشد!",
+    "description": "Clipboard error status"
+  },
+  "statusDeleted": {
+    "message": "آگهی حذف شد.",
+    "description": "Listing deleted status"
+  },
+  "statusNoneSelected": {
+    "message": "لطفاً ابتدا حداقل یک آگهی انتخاب کنید!",
+    "description": "No selection error"
+  },
+  "statusMemoryEmpty": {
+    "message": "حافظه خالی است!",
+    "description": "Memory empty error"
+  },
+  "statusInvalidPage": {
+    "message": "هیچ آگهی معتبری در این صفحه یافت نشد!",
+    "description": "Invalid page error"
+  },
+  "statusCopying": {
+    "message": "در حال خواندن آگهی...",
+    "description": "Copying status"
+  },
+  "statusAlreadyExists": {
+    "message": "این آگهی از قبل در حافظه وجود دارد!",
+    "description": "Already exists error"
+  },
+  "statusScriptError": {
+    "message": "خطای اجرای اسکریپت!",
+    "description": "Script error status"
+  },
+  "statusNoData": {
+    "message": "اطلاعات آگهی خوانده نشد!",
+    "description": "No data error"
+  },
+  "statusAdded": {
+    "message": "آگهی با موفقیت اضافه شد!",
+    "description": "Added successfully status"
+  },
+  "statusAddedWithMissing": {
+    "message": "آگهی اضافه شد! ($count$ فیلد فاقد اطلاعات)",
+    "description": "Added with missing fields warning",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoListingTabs": {
+    "message": "هیچ آگهی در برگه‌های باز یافت نشد!",
+    "description": "No listing tabs error"
+  },
+  "statusScanning": {
+    "message": "در حال اسکن: $completed$ / $total$",
+    "description": "Scanning progress status",
+    "placeholders": {
+      "completed": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusExtractError": {
+    "message": "داده‌های هیچ آگهی‌ای خوانده نشد!",
+    "description": "Extract error status"
+  },
+  "statusAllDuplicate": {
+    "message": "همه آگهی‌ها از قبل در حافظه بودند.",
+    "description": "All duplicate status"
+  },
+  "statusAddedFormat": {
+    "message": "$count$ آگهی اضافه شد!",
+    "description": "Added count format",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAddedWithTimeout": {
+    "message": "$added$ اضافه شد ($timeout$ برگه منقضی شد)",
+    "description": "Added with timeout",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "timeout": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddedWithFailed": {
+    "message": "$added$ اضافه شد ($failed$ برگه غیرقابل خواندن)",
+    "description": "Added with failed count",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "failed": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddedWithMissingCount": {
+    "message": "⚠️ $count$ آگهی دارای فیلدهای مفقود است",
+    "description": "Added with missing count",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAlreadyEmpty": {
+    "message": "حافظه از قبل خالی است!",
+    "description": "Already empty status"
+  },
+  "statusCleared": {
+    "message": "حافظه پاک شد.",
+    "description": "Cleared status"
+  },
+  "statusDownloaded": {
+    "message": "فایل دانلود شد.",
+    "description": "Downloaded status"
+  },
+  "statusCopied": {
+    "message": "کپی شد!",
+    "description": "Copied status"
+  },
+  "confirmClear": {
+    "message": "تمام $count$ آگهی موجود در حافظه حذف خواهند شد. آیا مطمئن هستید؟",
+    "description": "Clear confirmation prompt",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ownerLabel": {
+    "message": "مالک",
+    "description": "Owner label in summary table"
+  }
+}

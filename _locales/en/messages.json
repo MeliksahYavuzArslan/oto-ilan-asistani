@@ -1,0 +1,265 @@
+{
+  "appName": {
+    "message": "Auto Listing Assistant",
+    "description": "The name of the extension"
+  },
+  "appDescription": {
+    "message": "Copies AutoScout24 and Mobile.de listings with a single click for AI.",
+    "description": "The description of the extension"
+  },
+  "btnAddCurrent": {
+    "message": "+ Current Listing",
+    "description": "Button to add current tab"
+  },
+  "btnAddAll": {
+    "message": "+ Add All Tabs",
+    "description": "Button to add all tabs"
+  },
+  "btnClear": {
+    "message": "Clear",
+    "description": "Button to clear storage"
+  },
+  "counterZero": {
+    "message": "Memory: 0 listings",
+    "description": "Counter zero state"
+  },
+  "counterFormat": {
+    "message": "Memory: $count$ listings",
+    "description": "Counter format with count",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "btnSelectAll": {
+    "message": "Select All",
+    "description": "Select all checkbox label"
+  },
+  "btnCopyAll": {
+    "message": "Copy All",
+    "description": "Copy all button"
+  },
+  "btnCopySelected": {
+    "message": "Copy Selected",
+    "description": "Copy selected button"
+  },
+  "emptyMsg": {
+    "message": "No listings added yet.<br>Go to a listing page and click the buttons above.",
+    "description": "Empty state message"
+  },
+  "btnExport": {
+    "message": "Download as .txt",
+    "description": "Export button text"
+  },
+  "selectedFormat": {
+    "message": "$selected$ / $total$ selected",
+    "description": "Selected count format",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "noTitle": {
+    "message": "Unnamed Listing",
+    "description": "Default title if missing"
+  },
+  "warningMissingFields": {
+    "message": "Missing: $fields$",
+    "description": "Missing fields warning badge",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "warningMissingFieldsTooltip": {
+    "message": "Some fields could not be read automatically for this listing.",
+    "description": "Missing fields tooltip"
+  },
+  "aiInstructionPrompt": {
+    "message": "You are an expert automotive inspector. You will be given $count$ second-hand car listings (Price, KM, Year, Equipment, Damage, Link).",
+    "description": "AI instruction prompt header",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "topN": {
+        "content": "$2"
+      }
+    }
+  },
+  "aiExpertPromptText": {
+    "message": "You are an expert automotive inspector. You will be given 2 second-hand car listings (Price, KM, Year, Equipment, Damage, Link).\n\nOur goal: To find not just the cheapest car, but the mechanically soundest one that will require the least trips to the mechanic.\n\nYour task:\n1. Select and rank the top 2 soundest and most viable listings.\n2. For each vehicle, specify: vehicle name, link, brief selection rationale, and chronic risks of the engine/transmission.\n3. Briefly note listings with heavy damage, risky mileage, or suspicious details as \"Avoid\". Otherwise, do not mention it.\n4. If the vehicle age qualifies for a manufacturer warranty, specify any problems that could void this warranty status.\n\nRules:\n- Use ONLY the provided text for listing data (Price, KM, Damage).\n- Use your OWN technical knowledge, TÜV reports, and internet forum information for chronic issues and mechanical analysis.\n- Be brief, clear, and realistic. Never mention average listings.",
+    "description": "Full expert prompt text for AI in English"
+  },
+  "summaryTable": {
+    "message": "SUMMARY TABLE",
+    "description": "Summary table label"
+  },
+  "detailedListings": {
+    "message": "DETAILED LISTINGS",
+    "description": "Detailed listings label"
+  },
+  "listingLabel": {
+    "message": "LISTING $order$",
+    "description": "Listing index label",
+    "placeholders": {
+      "order": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusSaveError": {
+    "message": "Save error occurred!",
+    "description": "Save error status"
+  },
+  "statusClipboardError": {
+    "message": "Failed to copy to clipboard!",
+    "description": "Clipboard error status"
+  },
+  "statusDeleted": {
+    "message": "Listing deleted.",
+    "description": "Listing deleted status"
+  },
+  "statusNoneSelected": {
+    "message": "Please select at least one listing first!",
+    "description": "No selection error"
+  },
+  "statusMemoryEmpty": {
+    "message": "Memory is empty!",
+    "description": "Memory empty error"
+  },
+  "statusInvalidPage": {
+    "message": "No valid listing found on this page!",
+    "description": "Invalid page error"
+  },
+  "statusCopying": {
+    "message": "Reading listing...",
+    "description": "Copying status"
+  },
+  "statusAlreadyExists": {
+    "message": "This listing is already in memory!",
+    "description": "Already exists error"
+  },
+  "statusScriptError": {
+    "message": "Script execution error!",
+    "description": "Script error status"
+  },
+  "statusNoData": {
+    "message": "Could not read listing data!",
+    "description": "No data error"
+  },
+  "statusAdded": {
+    "message": "Listing added successfully!",
+    "description": "Added successfully status"
+  },
+  "statusAddedWithMissing": {
+    "message": "Listing added! ($count$ fields missing data)",
+    "description": "Added with missing fields warning",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoListingTabs": {
+    "message": "No listings found in open tabs!",
+    "description": "No listing tabs error"
+  },
+  "statusScanning": {
+    "message": "Scanning: $completed$ / $total$",
+    "description": "Scanning progress status",
+    "placeholders": {
+      "completed": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusExtractError": {
+    "message": "Could not read data for any listing!",
+    "description": "Extract error status"
+  },
+  "statusAllDuplicate": {
+    "message": "All listings were already in memory.",
+    "description": "All duplicate status"
+  },
+  "statusAddedFormat": {
+    "message": "$count$ listings added!",
+    "description": "Added count format",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAddedWithTimeout": {
+    "message": "$added$ added ($timeout$ tabs timed out)",
+    "description": "Added with timeout",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "timeout": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddedWithFailed": {
+    "message": "$added$ added ($failed$ tabs unreadable)",
+    "description": "Added with failed count",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "failed": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddedWithMissingCount": {
+    "message": "⚠️ $count$ listings have missing fields",
+    "description": "Added with missing count",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAlreadyEmpty": {
+    "message": "Memory is already empty!",
+    "description": "Already empty status"
+  },
+  "statusCleared": {
+    "message": "Memory cleared.",
+    "description": "Cleared status"
+  },
+  "statusDownloaded": {
+    "message": "File downloaded.",
+    "description": "Downloaded status"
+  },
+  "statusCopied": {
+    "message": "Copied!",
+    "description": "Copied status"
+  },
+  "confirmClear": {
+    "message": "All $count$ listings in memory will be deleted. Are you sure?",
+    "description": "Clear confirmation prompt",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ownerLabel": {
+    "message": "Owner",
+    "description": "Owner label in summary table"
+  }
+}

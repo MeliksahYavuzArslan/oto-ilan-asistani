@@ -1,0 +1,265 @@
+{
+  "appName": {
+    "message": "Auto-Inserat Assistent",
+    "description": "The name of the extension"
+  },
+  "appDescription": {
+    "message": "Kopiert AutoScout24- und Mobile.de-Inserate mit einem Klick für KI.",
+    "description": "The description of the extension"
+  },
+  "btnAddCurrent": {
+    "message": "+ Aktuelles Inserat",
+    "description": "Button to add current tab"
+  },
+  "btnAddAll": {
+    "message": "+ Alle Tabs hinzufügen",
+    "description": "Button to add all tabs"
+  },
+  "btnClear": {
+    "message": "Löschen",
+    "description": "Button to clear storage"
+  },
+  "counterZero": {
+    "message": "Speicher: 0 Inserate",
+    "description": "Counter zero state"
+  },
+  "counterFormat": {
+    "message": "Speicher: $count$ Inserate",
+    "description": "Counter format with count",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "btnSelectAll": {
+    "message": "Alle auswählen",
+    "description": "Select all checkbox label"
+  },
+  "btnCopyAll": {
+    "message": "Alle kopieren",
+    "description": "Copy all button"
+  },
+  "btnCopySelected": {
+    "message": "Ausgewählte kopieren",
+    "description": "Copy selected button"
+  },
+  "emptyMsg": {
+    "message": "Noch keine Inserate hinzugefügt.<br>Gehen Sie zu einem Inserat und klicken Sie oben.",
+    "description": "Empty state message"
+  },
+  "btnExport": {
+    "message": "Als .txt herunterladen",
+    "description": "Export button text"
+  },
+  "selectedFormat": {
+    "message": "$selected$ / $total$ ausgewählt",
+    "description": "Selected count format",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "noTitle": {
+    "message": "Unbenanntes Inserat",
+    "description": "Default title if missing"
+  },
+  "warningMissingFields": {
+    "message": "Fehlt: $fields$",
+    "description": "Missing fields warning badge",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "warningMissingFieldsTooltip": {
+    "message": "Einige Felder konnten für dieses Inserat nicht automatisch gelesen werden.",
+    "description": "Missing fields tooltip"
+  },
+  "aiInstructionPrompt": {
+    "message": "Sie sind ein Kfz-Experte. Sie erhalten $count$ Gebrauchtwagen-Inserate (Preis, KM, Jahr, Ausstattung, Schaden, Link).",
+    "description": "AI instruction prompt header",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "topN": {
+        "content": "$2"
+      }
+    }
+  },
+  "aiExpertPromptText": {
+    "message": "Sie sind ein Kfz-Experte. Sie erhalten 2 Gebrauchtwagen-Inserate (Preis, KM, Jahr, Ausstattung, Schaden, Link).\n\nUnser Ziel: Nicht nur das billigste Auto zu finden, sondern das mechanisch robusteste, das die wenigsten Werkstattbesuche erfordert.\n\nIhre Aufgabe:\n1. Wählen Sie die 2 robustesten und sinnvollsten Inserate aus und ordnen Sie sie an.\n2. Geben Sie für jedes Fahrzeug an: Fahrzeugname, Link, kurze Begründung und die chronischen Risiken von Motor/Getriebe.\n3. Kennzeichnen Sie Inserate mit schweren Schäden, riskantem Kilometerstand oder verdächtigen Details kurz als \"Meiden\". Andernfalls nicht erwähnen.\n4. Wenn das Fahrzeugalter die Herstellergarantie erfüllt, geben Sie Probleme an, die diesen Garantiestatus ungültig machen könnten.\n\nRegeln:\n- Verwenden Sie NUR den bereitgestellten Text für Inseratsdaten (Preis, KM, Schaden).\n- Nutzen Sie für chronische Probleme und mechanische Analysen Ihr EIGENES Fachwissen, TÜV-Berichte und Internet-Forenoffenbarungen.\n- Seien Sie kurz, klar und realistisch. Erwähnen Sie niemals Durchschnittsangebote.",
+    "description": "Full expert prompt text for AI in German"
+  },
+  "summaryTable": {
+    "message": "ÜBERSICHTSTABELLE",
+    "description": "Summary table label"
+  },
+  "detailedListings": {
+    "message": "DETAILLIERTE INSERATE",
+    "description": "Detailed listings label"
+  },
+  "listingLabel": {
+    "message": "INSERAT $order$",
+    "description": "Listing index label",
+    "placeholders": {
+      "order": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusSaveError": {
+    "message": "Speicherfehler aufgetreten!",
+    "description": "Save error status"
+  },
+  "statusClipboardError": {
+    "message": "Konnte nicht in die Zwischenablage kopiert werden!",
+    "description": "Clipboard error status"
+  },
+  "statusDeleted": {
+    "message": "Inserat gelöscht.",
+    "description": "Listing deleted status"
+  },
+  "statusNoneSelected": {
+    "message": "Bitte wählen Sie zuerst mindestens ein Inserat aus!",
+    "description": "No selection error"
+  },
+  "statusMemoryEmpty": {
+    "message": "Speicher ist leer!",
+    "description": "Memory empty error"
+  },
+  "statusInvalidPage": {
+    "message": "Kein gültiges Inserat auf dieser Seite gefunden!",
+    "description": "Invalid page error"
+  },
+  "statusCopying": {
+    "message": "Inserat wird gelesen...",
+    "description": "Copying status"
+  },
+  "statusAlreadyExists": {
+    "message": "Dieses Inserat ist bereits im Speicher!",
+    "description": "Already exists error"
+  },
+  "statusScriptError": {
+    "message": "Skript-Ausführungsfehler!",
+    "description": "Script error status"
+  },
+  "statusNoData": {
+    "message": "Inseratsdaten konnten nicht gelesen werden!",
+    "description": "No data error"
+  },
+  "statusAdded": {
+    "message": "Inserat erfolgreich hinzugefügt!",
+    "description": "Added successfully status"
+  },
+  "statusAddedWithMissing": {
+    "message": "Inserat hinzugefügt! ($count$ Felder fehlen)",
+    "description": "Added with missing fields warning",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoListingTabs": {
+    "message": "Keine Inserate in offenen Tabs gefunden!",
+    "description": "No listing tabs error"
+  },
+  "statusScanning": {
+    "message": "Scannen: $completed$ / $total$",
+    "description": "Scanning progress status",
+    "placeholders": {
+      "completed": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusExtractError": {
+    "message": "Daten für kein Inserat konnten gelesen werden!",
+    "description": "Extract error status"
+  },
+  "statusAllDuplicate": {
+    "message": "Alle Inserate waren bereits im Speicher.",
+    "description": "All duplicate status"
+  },
+  "statusAddedFormat": {
+    "message": "$count$ Inserate hinzugefügt!",
+    "description": "Added count format",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAddedWithTimeout": {
+    "message": "$added$ hinzugefügt ($timeout$ Tabs Zeitüberschreitung)",
+    "description": "Added with timeout",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "timeout": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddedWithFailed": {
+    "message": "$added$ hinzugefügt ($failed$ Tabs unlesbar)",
+    "description": "Added with failed count",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "failed": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddedWithMissingCount": {
+    "message": "⚠️ $count$ Inserate haben fehlende Felder",
+    "description": "Added with missing count",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAlreadyEmpty": {
+    "message": "Speicher ist bereits leer!",
+    "description": "Already empty status"
+  },
+  "statusCleared": {
+    "message": "Speicher geleert.",
+    "description": "Cleared status"
+  },
+  "statusDownloaded": {
+    "message": "Datei heruntergeladen.",
+    "description": "Downloaded status"
+  },
+  "statusCopied": {
+    "message": "Kopiert!",
+    "description": "Copied status"
+  },
+  "confirmClear": {
+    "message": "Alle $count$ Inserate im Speicher werden gelöscht. Sind Sie sicher?",
+    "description": "Clear confirmation prompt",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ownerLabel": {
+    "message": "Besitzer",
+    "description": "Owner label in summary table"
+  }
+}
